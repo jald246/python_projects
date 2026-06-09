@@ -1,0 +1,7 @@
+2026/06/09-12:39:59.652 1b0 Reusing MANIFEST C:\Users\Jessie\PycharmProjects\PythonProject\python_projects\week_5\automating_exercise\chrome_profile\Default\IndexedDB\https_appbrewery.github.io_0.indexeddb.leveldb/MANIFEST-000001
+2026/06/09-12:39:59.652 1b0 Recovering log #10
+2026/06/09-12:39:59.653 1b0 Reusing old log C:\Users\Jessie\PycharmProjects\PythonProject\python_projects\week_5\automating_exercise\chrome_profile\Default\IndexedDB\https_appbrewery.github.io_0.indexeddb.leveldb/000010.log 
+2026/06/09-12:39:59.726 1b0 Compacting 1@1 + 1@2 files
+2026/06/09-12:39:59.756 1b0 Generated table #13@1: 1725 keys, 55180 bytes
+2026/06/09-12:39:59.756 1b0 Compacted 1@1 + 1@2 files => 55180 bytes
+2026/06/09-12:39:59.759 1b0 compacted to: files[ 0 0 1 0 0 0 0 ]
